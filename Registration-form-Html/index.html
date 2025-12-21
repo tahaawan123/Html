@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Registration Form</title>
+  </head>
+  <body bgcolor="#D3F0F2">
+    <div style="width: 700px; margin: 0 auto; text-align: left">
+      <h1>Student Registration Form</h1>
+      <form>
+        <fieldset>
+          <legend>Student Registration Form</legend>
+          <label><b>First Name:</b></label>
+          <input
+            type="text"
+            name="firstname"
+            maxlength="30"
+            placeholder="First Name"
+          />
+          <p>(max 30 characters a-z and A-Z)</p>
+          <label><b>Last Name:</b></label>
+          <input
+            type="text"
+            name="lastname"
+            maxlength="30"
+            placeholder="Last Name"
+          />
+          <p>(max 30 characters a-z and A-Z)</p>
+          <label><b>Date of Birth:</b></label>
+          <select name="date">
+            <option value="date">1</option>
+            <option value="date">2</option>
+            <option value="date">3</option>
+            <option value="date">4</option>
+            <option value="date">5</option>
+            <option value="date">6</option>
+            <option value="date">7</option>
+            <option value="date">8</option>
+            <option value="date">9</option>
+            <option value="date">10</option>
+            <option value="date">11</option>
+            <option value="date">12</option>
+            <option value="date">13</option>
+            <option value="date">14</option>
+            <option value="date">15</option>
+            <option value="date">16</option>
+            <option value="date">17</option>
+            <option value="date">18</option>
+            <option value="date">19</option>
+            <option value="date">20</option>
+            <option value="date">21</option>
+            <option value="date">22</option>
+            <option value="date">23</option>
+            <option value="date">24</option>
+            <option value="date">25</option>
+            <option value="date">26</option>
+            <option value="date">27</option>
+            <option value="date">28</option>
+            <option value="date">29</option>
+            <option value="date">30</option>
+            <option value="date">31</option>
+          </select>
+          <select name="month">
+            <option value="month">January</option>
+            <option value="month">February</option>
+            <option value="month">March</option>
+            <option value="month">April</option>
+            <option value="month">May</option>
+            <option value="month">June</option>
+            <option value="month">July</option>
+            <option value="month">August</option>
+            <option value="month">September</option>
+            <option value="month">October</option>
+            <option value="month">November</option>
+            <option value="month">December</option>
+          </select>
+          <select name="year">
+            <option value="year">2001</option>
+            <option value="year">2002</option>
+            <option value="year">2003</option>
+            <option value="year">2004</option>
+            <option value="year">2005</option>
+            <option value="year">2006</option>
+            <option value="year">2007</option>
+            <option value="year">2008</option>
+            <option value="year">2009</option>
+            <option value="year">2010</option>
+            <option value="year">2011</option>
+            <option value="year">2012</option>
+            <option value="year">2013</option>
+            <option value="year">2014</option>
+            <option value="year">2015</option>
+          </select>
+          <br />
+          <br />
+
+          <label><b>Email:</b></label>
+          <input type="email" name="email" placeholder="tahaemail@..." />
+          <br />
+          <br />
+          <label><b>Contact Number:</b></label>
+          <input
+            type="tel"
+            name="mobNumber"
+            maxlength="11"
+            placeholder="your contact number"
+          />
+          <p>(11 Digits Number)</p>
+          <br />
+
+          <label><b>Gender:</b></label>
+          <input type="radio" name="gender" value="male" />Male
+          <input type="radio" name="gender" value="female" />Female
+          <input type="radio" name="gender" value="other" />Other
+          <br />
+          <br />
+          <label><b>Address:</b></label>
+          <br />
+
+          <textarea name="address" rows="6" cols="30">
+write your address here.....</textarea
+          >
+          <br />
+          <br />
+
+          <label><b>City:</b></label>
+          <input
+            type="text"
+            name="city"
+            maxlength="30"
+            placeholder="your city name"
+          />
+          <p>(max 30 characters a-z and A-Z)</p>
+
+          <br />
+
+          <label><b>Pincode:</b></label>
+          <input
+            type="text"
+            name="pincode"
+            maxlength="6"
+            placeholder="your pincode"
+          />
+          <p>(6 Digits Number)</p>
+
+          <br />
+
+          <label><b>State:</b></label>
+          <input
+            type="text"
+            name="state"
+            maxlength="30"
+            placeholder="your state name"
+          />
+          <p>(max 30 characters a-z and A-Z)</p>
+
+          <br />
+
+          <label><b>Country:</b></label>
+          <input
+            type="text"
+            name="country"
+            maxlength="20"
+            placeholder="your country name"
+          />
+          <br />
+          <br />
+
+          <label><b>Hobbies:</b></label>
+          <input type="checkbox" name="hobbies" value="reading" />Reading
+          <input type="checkbox" name="hobbies" value="writing" />Writing
+          <input type="checkbox" name="hobbies" value="sports" />Sports
+          <input type="checkbox" name="hobbies" value="music" />Music
+          <label for="other"><b>Other:</b></label>
+          <input type="text" name="hobby" placeholder="your other hobby" />
+          <br />
+          <br />
+
+          <label><b>Qualifications:</b></label>
+          <table>
+            <tbody>
+              <tr>
+                <th>S.No. Examination</th>
+                <th>Board</th>
+                <th>Percentage</th>
+                <th>Year of Passing</th>
+              </tr>
+
+              <tr>
+                <th>1. Class X</th>
+
+                <td><input type="text" /></td>
+                <td><input type="text" /></td>
+                <td><input type="text" /></td>
+              </tr>
+
+              <tr>
+                <th>2. Class XII</th>
+
+                <td><input type="text" /></td>
+                <td><input type="text" /></td>
+                <td><input type="text" /></td>
+              </tr>
+
+              <tr>
+                <th>3. Graduations</th>
+
+                <td><input type="text" /></td>
+                <td><input type="text" /></td>
+                <td><input type="text" /></td>
+              </tr>
+
+              <tr>
+                <th>4. Masters</th>
+
+                <td><input type="text" /></td>
+                <td><input type="text" /></td>
+                <td><input type="text" /></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <br />
+          <br />
+
+          <label><b>Courses Applied For >>></b></label>
+          <input type="Radio" name="course" value="bca" />BCA
+          <input type="Radio" name="course" value="bsc" />BSc
+          <input type="Radio" name="course" value="bcom" />B.Com
+          <input type="Radio" name="course" value="ba" />B.A
+
+          <br />
+          <br />
+
+          <input type="image" name="submit-img" src="./img/submit-img.png" width="100px" height="50px"/>
+          <input type="image" name="reset-img" src="./img/reset.webp" width="100px" height="50px"/>
+        </fieldset>
+      </form>
+    </div>
+  </body>
+</html>
